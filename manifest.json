@@ -1,1 +1,1 @@
-{"name":"音楽記号のかくれんぼ","short_name":"記号かくれんぼ","start_url":"./index.html","display":"standalone","background_color":"#fff3e3","theme_color":"#f9e7d4","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name":"音楽記号のかくれんぼ","short_name":"かくれんぼ","start_url":"./index.html","display":"standalone","background_color":"#fff1df","theme_color":"#fff1df","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
